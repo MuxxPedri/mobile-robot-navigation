@@ -1,0 +1,21 @@
+{
+  "enableMotion": false,
+  "robotName": "",
+  "master": "",
+  "localIP": "",
+  "poseTopic": "",
+  "cmdTopic": "",
+  "start": [],
+  "goal": [],
+  "initialHeadingDeg": 0,
+  "bounds": [],
+  "excludedRect": [],
+  "obstacleCenters": [],
+  "obstacleSize": [0.297, 0.210],
+  "forkIndex": 0,
+  "radius": null,
+  "maxV": null,
+  "maxW": null,
+  "cruise": null,
+  "accel": null
+}
